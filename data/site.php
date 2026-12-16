@@ -87,6 +87,11 @@ return [
             'title' => 'Mallor Contable — Inventario, ventas y facturación electrónica para tu negocio',
             'description' => 'Registra ventas al instante, controla tu inventario y factura electrónicamente. Software rápido para ferreterías, almacenes y tiendas del Sur del Meta y el Guaviare.',
         ],
+        'politica-privacidad' => [
+            'template' => 'politica-privacidad',
+            'title' => 'Política de privacidad — Mallor App',
+            'description' => 'Política de privacidad de la aplicación móvil Mallor de Ciare Group. Describe qué datos recopilamos, cómo los usamos y cómo protegemos tu información.',
+        ],
         '404' => [
             'template' => 'not-found',
             'title' => 'Página no encontrada',

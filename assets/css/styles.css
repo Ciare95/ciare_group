@@ -776,6 +776,53 @@ textarea:focus {
     background: var(--navy);
 }
 
+/* ── Prosa larga (política de privacidad, términos) ── */
+.prose-section {
+    padding-block: 3rem 5rem;
+}
+
+.prose-container {
+    width: min(var(--content), calc(100% - 32px));
+    max-width: 720px;
+    margin-inline: auto;
+}
+
+.prose-container h2 {
+    margin-top: 2.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.prose-container p,
+.prose-container ul {
+    margin-bottom: 1rem;
+    line-height: 1.75;
+    color: var(--ink);
+}
+
+.prose-container ul {
+    padding-left: 1.4rem;
+}
+
+.prose-container li {
+    margin-bottom: 0.5rem;
+}
+
+.prose-container code {
+    font-family: monospace;
+    font-size: 0.9em;
+    background: #f1f1f0;
+    padding: 0.1em 0.4em;
+    border-radius: 4px;
+}
+
+.prose-container a {
+    color: var(--navy);
+    text-underline-offset: 3px;
+}
+
 @media (max-width: 920px) {
     .header-inner {
         grid-template-columns: auto auto;
@@ -858,7 +905,8 @@ textarea:focus {
     .future-projects,
     .values-section,
     .footer-grid,
-    .footer-bottom {
+    .footer-bottom,
+    .prose-container {
         width: min(100% - 24px, var(--content));
     }
 
